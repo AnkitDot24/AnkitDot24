@@ -1,46 +1,67 @@
 # 🔥 ANKIT MOHANTY
 
-### SOFTWARE ENGINEER | FULL STACK DEVELOPER
+<div align="center">
 
-> Discipline over motivation. Consistency over perfection.
+### 影 — THE HANMA MINDSET
 
----
+**SOFTWARE ENGINEER | FULL STACK DEVELOPER**
 
-## 🥋 THE FIGHTER BEHIND THE CODE
+*Discipline. Focus. Continuous Evolution.*
 
-I'm a software developer who enjoys exploring technologies, building applications, and solving real-world problems.
-
-- ⚡ I learn by building.
-- 🧠 I believe in understanding fundamentals.
-- 💻 I work across frontend, backend and databases.
-- 🔥 Always pushing myself to improve.
-
-## ⚔️ ARSENAL
-
-**Languages:** JavaScript, PHP, Python, SQL
-
-**Frontend:** React.js, Next.js, HTML, CSS
-
-**Backend:** Node.js, Express.js
-
-**Database:** MongoDB, MySQL, Firebase
-
-**Tools:** Git, GitHub, Postman, AWS
-
-## 📊 BATTLE RECORD
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&bg_color=0D1117&title_color=E63946&icon_color=E63946&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&bg_color=0D1117&title_color=E63946&hide_border=true)
-
-## 🩸 THE HANMA PHILOSOPHY
-
-**DISCIPLINE. STRENGTH. PERSEVERANCE.**
-
-弱肉強食
-
-*Only continuous improvement matters.*
+</div>
 
 ---
 
-**Thanks for visiting. Keep getting stronger.**
+### 🥊 WHO AM I?
+
+Hey! I'm Ankit, a developer who enjoys building things, exploring technologies and learning through experience.
+
+- 💻 Passionate about software development.
+- ⚡ Interested in frontend and backend engineering.
+- 🧠 Always curious about how things work.
+- 🌱 Learning something new every day.
+- 🥋 Inspired by the discipline and mindset of the Hanma family.
+
+### ⚔️ MY ARSENAL
+
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+
+**Development**
+
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+
+### 🩸 THE HANMA PHILOSOPHY
+
+> "Strength comes from pushing beyond your limits."
+
+**DISCIPLINE > MOTIVATION**
+
+**CONSISTENCY > PERFECTION**
+
+**PROGRESS > EXCUSES**
+
+弱肉強食 — The law of the jungle.
+
+---
+
+### 🌐 FIND ME HERE
+
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](YOUR_LINKEDIN_URL)
+
+<div align="center">
+
+### 🥋 KEEP EVOLVING.
+
+*The journey has just begun.*
+
+</div>
