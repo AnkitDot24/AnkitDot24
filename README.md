@@ -1,66 +1,38 @@
-# 🔥 ANKIT MOHANTY
+# GUTS // ANKIT
 
-<div align="center">
+### SOFTWARE ENGINEER | FULL STACK DEVELOPER
 
-### 影 — THE HANMA MINDSET
-
-**SOFTWARE ENGINEER | FULL STACK DEVELOPER**
-
-*Discipline. Focus. Continuous Evolution.*
-
-</div>
+**A mind that keeps building. A will that never breaks.**
 
 ---
 
-### 🥊 WHO AM I?
+### ABOUT ME
 
-Hey! I'm Ankit, a developer who enjoys building things, exploring technologies and learning through experience.
+Just a developer navigating the endless battlefield of code.
 
-- 💻 Passionate about software development.
-- ⚡ Interested in frontend and backend engineering.
-- 🧠 Always curious about how things work.
-- 🌱 Learning something new every day.
-- 🥋 Inspired by the discipline and mindset of the Hanma family.
+- Building things, one line at a time.
+- Exploring technologies and learning through experience.
+- Focused on software engineering and problem-solving.
+- Always moving forward, regardless of the odds.
 
-### ⚔️ MY ARSENAL
+### ⚔️ WEAPONS OF CHOICE
 
-**Languages**
+JavaScript · React · Next.js · Node.js · Express · MongoDB · MySQL · PHP · Python
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+### THE STRUGGLE
 
-**Development**
+> "Even if we are wounded, even if we are tortured, we will struggle to survive."
 
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
-![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=FFFFFF)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
-
-### 🩸 THE HANMA PHILOSOPHY
-
-> "Strength comes from pushing beyond your limits."
-
-**DISCIPLINE > MOTIVATION**
-
-**CONSISTENCY > PERFECTION**
-
-**PROGRESS > EXCUSES**
-
-弱肉強食 — The law of the jungle.
+**STRUGGLE. ENDURE. EVOLVE.**
 
 ---
 
-### 🌐 FIND ME HERE
+### FIND ME
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnkitDot24)
+[GitHub](https://github.com/YOUR_USERNAME) · [LinkedIn](YOUR_LINKEDIN_URL)
 
 <div align="center">
 
-### 🥋 KEEP EVOLVING.
-
-*The journey has just begun.*
+**THE JOURNEY CONTINUES.**
 
 </div>
